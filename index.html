@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EduAssist AI | Smart Education Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #2563eb; --bg: #f8fafc; --text: #0f172a; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; margin: 0; background-color: var(--bg); color: var(--text); overflow-x: hidden; }
+        
+        /* Navigation Bar like HireSight */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: white; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 100; }
+        .logo { font-weight: 700; font-size: 1.4rem; color: var(--primary); }
+        .nav-links a { margin-left: 25px; text-decoration: none; color: #64748b; font-weight: 600; font-size: 0.9rem; }
+
+        /* Hero Section */
+        .hero { padding: 100px 10%; text-align: center; background: radial-gradient(circle at top right, #e0e7ff 0%, transparent 40%); }
+        .badge { background: #dbeafe; color: var(--primary); padding: 8px 18px; border-radius: 50px; font-weight: 600; font-size: 0.85rem; display: inline-block; margin-bottom: 20px; }
+        h1 { font-size: 3.8rem; margin: 10px 0; letter-spacing: -2px; line-height: 1.1; color: #1e293b; }
+        .hero p { font-size: 1.2rem; color: #64748b; max-width: 700px; margin: 25px auto 45px; line-height: 1.6; }
+        
+        /* Features like HireSight Showcase */
+        .features { display: flex; gap: 25px; justify-content: center; padding: 0 10%; margin-top: 20px; }
+        .card { background: white; padding: 35px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.04); border: 1px solid #f1f5f9; flex: 1; text-align: left; transition: transform 0.3s ease; }
+        .card:hover { transform: translateY(-10px); }
+        .card h3 { color: var(--primary); font-size: 1.2rem; margin-bottom: 15px; }
+        .card p { font-size: 0.95rem; color: #64748b; margin: 0; }
+
+        footer { margin-top: 80px; padding: 40px; text-align: center; border-top: 1px solid #e2e8f0; color: #94a3b8; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">EduAssist AI</div>
+        <div class="nav-links">
+            <a href="#">Showcase</a>
+            <a href="#">Solutions</a>
+            <a href="#">Support</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <span class="badge">AI-Powered Academic Assistant</span>
+        <h1>Transform Your <br>Learning Experience</h1>
+        <p>Instant answers to admissions, course details, and campus guidance. Our advanced AI companion is ready to help you 24/7.</p>
+        
+        <div class="features">
+            <div class="card">
+                <h3>Real-time Support</h3>
+                <p>Get instant query resolution for all admission and campus related tasks.</p>
+            </div>
+            <div class="card">
+                <h3>Smart Guidance</h3>
+                <p>Navigate through course structures and requirements with AI insights.</p>
+            </div>
+            <div class="card">
+                <h3>Multi-Channel</h3>
+                <p>Access your assistant seamlessly across Web and WhatsApp platforms.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Developed by 11024210027 | CAD Practical Task 2026
+    </footer>
+
+    <script>
+      window.watsonAssistantChatOptions = {
+        integrationID: "95fa767a-1b34-4e38-bc33-b492659250fa", //
+        region: "au-syd", 
+        serviceInstanceID: "b9fbe9fb-241b-4db2-a716-8f83f5021dca", //
+        onLoad: async (instance) => { await instance.render(); }
+      };
+      setTimeout(function(){
+        const t=document.createElement('script');
+        t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+        document.head.appendChild(t);
+      });
+    </script>
+
+</body>
+</html>
